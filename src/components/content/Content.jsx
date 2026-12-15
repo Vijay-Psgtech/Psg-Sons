@@ -91,6 +91,7 @@ import {
   Alum88,
   Alum89,
   Alum90,
+  principal_FAC,
 } from "../../assets/alumniImages";
 
 export const TrusteeData = [
@@ -1407,10 +1408,10 @@ export const alumniGroups = {
       email: "charity@psgtech.edu",
     },
     {
-      image: Alum29,
-      name: "Dr.K.Prakasan",
+      image: principal_FAC,
+      name: "Dr. G. THILAGAVATHI",
       role: "Patron",
-      details: "Principal",
+      details: "Principal (FAC)",
       description: "PSG College of Technology Peelamedu, Coimbatore - 641 004",
       email: "principal@psgtech.ac.in",
     },
