@@ -88,6 +88,7 @@ export { default as Alum87 } from "./alumniImages/alum87.jpg";
 export { default as Alum88 } from "./alumniImages/alum88.jpg";
 export { default as Alum89 } from "./alumniImages/alum89.jpg";
 export { default as Alum90 } from "./alumniImages/alum90.jpg";
+export { default as principal_FAC } from "./alumniImages/principal_FAC.jpg";
 
 
 
