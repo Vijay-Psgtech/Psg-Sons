@@ -146,7 +146,7 @@ const Alumni2 = () => {
                 <img
                   src={alum.image}
                   alt={alum.name}
-                  className="w-full h-60 object-cover rounded-lg mb-4 sm:mb-6"
+                  className="w-full h-60 object-cover object-top rounded-lg mb-4 sm:mb-6"
                 />
                 <h1 className="text-lg sm:text-xl lg:text-2xl font-bold tracking-tight whitespace-pre-wrap">
                   {alum.name}

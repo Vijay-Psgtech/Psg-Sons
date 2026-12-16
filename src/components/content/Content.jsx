@@ -91,7 +91,7 @@ import {
   Alum88,
   Alum89,
   Alum90,
-  principal_FAC,
+  principal,
 } from "../../assets/alumniImages";
 
 export const TrusteeData = [
@@ -1408,7 +1408,7 @@ export const alumniGroups = {
       email: "charity@psgtech.edu",
     },
     {
-      image: principal_FAC,
+      image: principal,
       name: "Dr. G. THILAGAVATHI",
       role: "Patron",
       details: "Principal (FAC)",
